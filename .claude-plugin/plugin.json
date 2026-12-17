@@ -1,0 +1,16 @@
+{
+  "name": "super-wingman",
+  "displayName": "Super Wingman",
+  "icon": "./assets/icon.png",
+  "version": "1.1.0",
+  "description": "Review new leads, open deals, sales activity and marketing results in a Super Wingman workspace. Includes six reporting skills. Requires owner or admin authorization. Optional sample replies use models operated by Anthropic or Google.",
+  "author": {
+    "name": "Super Wingman",
+    "email": "info@superwingman.com",
+    "url": "https://superwingman.com/"
+  },
+  "homepage": "https://app.superwingman.com/wingman-mcp/index.html",
+  "privacyPolicyUrl": "https://superwingman.com/privacy/",
+  "license": "UNLICENSED",
+  "keywords": ["crm", "sales", "pipeline", "marketing", "reporting"]
+}

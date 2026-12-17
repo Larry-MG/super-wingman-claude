@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wingman": {
+      "type": "http",
+      "url": "https://app.superwingman.com/api/mcp"
+    }
+  }
+}
