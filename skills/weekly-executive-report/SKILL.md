@@ -19,7 +19,7 @@ Read both periods for each permitted priority, respecting the remaining quota.
 
 - `get_speed_to_lead` gives median first real response and response thresholds. Keep unanswered leads visible where available.
 - `get_bookings_summary` with `basis` set to `booked` measures appointments made. Use `scheduled` for visits and attendance. Keep these populations separate.
-- `get_sales_metrics` counts jobs plus unlinked won deals once. Collected and outstanding amounts concern jobs created in the window. Avoid describing them as cash flow during the week.
+- `get_sales_metrics` excludes archived jobs and their linked wins. Each sale counts once on the win date or, without a current win, the job creation date. Collected and outstanding show the current amounts for those sales. Avoid describing them as weekly cash flow.
 - `get_message_delivery` reports current outcomes for outbound messages created in the period. Separate provider acceptance, delivery, failures and unknowns. Recent receipts can change.
 
 ## Write for leadership
